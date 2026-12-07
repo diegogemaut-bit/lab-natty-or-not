@@ -35,7 +35,7 @@ Descreva como você criou o conteúdo
 
 ## 🚀 Resultados
 1 - IMAGEM:
-![Reportagem sobre Agente de IA](Imagem_IA.png)
+!Reportagem sobre Agente de IA(Imagem_IA.png)
 
 2 - TEXTO:
 🌐 Educação em 2035: Agente de IA assume o papel de professor e revoluciona o ensino de Inteligência Artificial
