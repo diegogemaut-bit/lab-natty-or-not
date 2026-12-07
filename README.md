@@ -26,5 +26,5 @@ Durante as aulas, os alunos aprendem a construir agentes inteligentes, conectar 
 Segundo um pesquisador da Universidade Global de Inteligência Artificial, Dr. Alex Martins, “o futuro não pertence apenas a quem sabe conversar com a IA, mas a quem consegue construir, conectar e aprimorar agentes inteligentes”. Para os estudantes, essa transformação representa uma nova oportunidade: aprender com uma tecnologia que também ensina a criar tecnologias. Em 2035, a sala de aula deixou de ser apenas um espaço físico e passou a ser um ambiente inteligente de descobertas, co****laboração e evolução contínua.
 
 ## 💭 Reflexão 
-Projeto intuitivo e com um detalhe super importante: ele não traz apenas o passo a passo das atividades, mas também aborda um tema que está borbulhando na internet, gerando muitas polêmicas, especulações e dúvidas sobre a veracidade dos conteúdos na web.
+Natty or Not: Tema que está borbulhando na internet, gerando muitas polêmicas, especulações e dúvidas sobre a veracidade dos conteúdos na web.
 
