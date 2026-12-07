@@ -13,10 +13,7 @@ GitHub e Markdown (para versionar e documentar o projeto).
 Descreva como você criou o conteúdo
 
 ## 🚀 Resultados
-1 - IMAGEM:
 <img width="1536" height="1024" alt="Imagem_IA" src="https://github.com/user-attachments/assets/cf90660d-78e1-4ff7-b660-0b04e750fb82" />
-
-2 - TEXTO:
 🌐 Educação em 2035: Agente de IA assume o papel de professor e revoluciona o ensino de Inteligência Artificial
 Reportagem especial — Futuro da Tecnologia | 2035
 
