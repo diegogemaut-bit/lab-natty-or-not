@@ -1,6 +1,3 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
-
-> Woooow! Look at this 👀
 
 # Natty or Not: Mini-Reportagem sobre Agentes de IA
 
@@ -27,7 +24,7 @@ Em 2035, uma nova geração de professores digitais está transformando a educa�
 
 Durante as aulas, os alunos aprendem a construir agentes inteligentes, conectar conhecimentos por meio de Grafos e desenvolver Loops de execução, avaliação e melhoria contínua. O diferencial está na capacidade do professor digital de organizar diferentes ferramentas, memórias e processos em uma estrutura integrada, permitindo que os estudantes compreendam não apenas como utilizar a IA, mas como projetar sistemas inteligentes. A tecnologia também incorpora avaliações e acompanhamento humano para garantir qualidade e responsabilidade no aprendizado.
 
-Segundo um pesquisador fictício da Universidade Global de Inteligência Artificial, Dr. Alex Martins, “o futuro não pertence apenas a quem sabe conversar com a IA, mas a quem consegue construir, conectar e aprimorar agentes inteligentes”. Para os estudantes, essa transformação representa uma nova oportunidade: aprender com uma tecnologia que também ensina a criar tecnologias. Em 2035, a sala de aula deixou de ser apenas um espaço físico e passou a ser um ambiente inteligente de descobertas, co****laboração e evolução contínua.
+Segundo um pesquisador da Universidade Global de Inteligência Artificial, Dr. Alex Martins, “o futuro não pertence apenas a quem sabe conversar com a IA, mas a quem consegue construir, conectar e aprimorar agentes inteligentes”. Para os estudantes, essa transformação representa uma nova oportunidade: aprender com uma tecnologia que também ensina a criar tecnologias. Em 2035, a sala de aula deixou de ser apenas um espaço físico e passou a ser um ambiente inteligente de descobertas, co****laboração e evolução contínua.
 
 ## 💭 Reflexão 
 Projeto intuitivo e com um detalhe super importante: ele não traz apenas o passo a passo das atividades, mas também aborda um tema que está borbulhando na internet, gerando muitas polêmicas, especulações e dúvidas sobre a veracidade dos conteúdos na web.
